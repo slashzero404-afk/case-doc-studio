@@ -1,0 +1,23 @@
+{
+  "name": "case-doc-studio",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts Documentary out/documentary_raw.mp4 --muted --crf 17",
+    "still": "remotion still src/index.ts Documentary out/still.png"
+  },
+  "dependencies": {
+    "remotion": "4.0.548",
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/react": "^18.3.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

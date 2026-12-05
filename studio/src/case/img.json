@@ -1,0 +1,42 @@
+{
+ "victim": {
+  "w": 900,
+  "h": 1200,
+  "fit": "keep"
+ },
+ "suspect": {
+  "w": 1920,
+  "h": 1080,
+  "fit": "fill"
+ },
+ "friend": {
+  "w": 900,
+  "h": 1200,
+  "fit": "keep"
+ },
+ "victim_now": {
+  "w": 900,
+  "h": 1200,
+  "fit": "keep"
+ },
+ "victim_wide": {
+  "w": 1920,
+  "h": 1080,
+  "fit": "fill"
+ },
+ "street": {
+  "w": 1920,
+  "h": 1080,
+  "fit": "fill"
+ },
+ "house": {
+  "w": 1920,
+  "h": 1080,
+  "fit": "fill"
+ },
+ "poster": {
+  "w": 1275,
+  "h": 1650,
+  "fit": "keep"
+ }
+}

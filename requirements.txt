@@ -1,0 +1,9 @@
+numpy
+scipy
+Pillow
+soundfile
+requests
+# optional tools
+opencv-python      # parallax_layers.py
+rembg              # parallax_layers.py
+faster-whisper     # transcribe.py
